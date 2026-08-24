@@ -11,6 +11,6 @@ require (
 	github.com/go-audio/wav v1.0.0
 	github.com/go-ole/go-ole v1.2.4
 	github.com/gordonklaus/portaudio v0.0.0-20180817120803-00e7307ccd93
-	github.com/gorilla/websocket v1.4.1
+	github.com/gorilla/websocket v1.5.3
 	github.com/julienschmidt/httprouter v1.3.0
 )
